@@ -1,0 +1,103 @@
+{
+  "access_programs": null,
+  "background": false,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1795870257,
+  "created_at": 1795870254,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_09ef61a9dae079f9016b0ace2e03e087d293147393c3eb6114",
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": 1800,
+  "max_tool_calls": null,
+  "model": "gpt-5.4-nano-2026-03-17",
+  "moderation": null,
+  "object": "response",
+  "output": [
+    {
+      "content": [
+        {
+          "annotations": [],
+          "logprobs": [],
+          "text": "1. **Candidate:** Erik Johansson  \n   **Decision:** Accepted  \n   **Reasoning:** Erik states a clear goal to switch to a web development career and has basic HTML/CSS knowledge, which aligns with beginner-friendly learning.  \n\n   **Email:**  \n   **Subject:** Decision on your Fullstack Course application  \n   Hi Erik,  \n   We’re pleased to inform you that your application is **Accepted**. You shared a strong goal to switch into web development and already have basic HTML/CSS knowledge, which will help you get started.  \n   To make the most of the course, come prepared to practice building small pages and experimenting with frontend concepts as you learn the fullstack pieces.  \n   Welcome aboard, and we look forward to your participation.  \n   Sincerely,  \n   **Admissions Team**  \n\n2. **Candidate:** Anna Svensson  \n   **Decision:** Accepted  \n   **Reasoning:** Anna has a relevant motivation to deepen backend skills and has demonstrated web development experience with React and Node.js, fitting the course’s goal to support frontend/backend improvement.  \n\n   **Email:**  \n   **Subject:** Decision on your Fullstack Course application  \n   Hi Anna,  \n   We’re happy to let you know that your application is **Accepted**. You described a clear intent to deepen backend skills, and your experience building web applications with React and Node.js aligns well with what you’ll continue developing.  \n   As you start, focus on connecting frontend work to backend behavior (APIs, data handling, and end-to-end thinking) so your learning reinforces the fullstack workflow.  \n   Looking forward to seeing you in the course.  \n   Best regards,  \n   **Admissions Team**",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_09ef61a9dae079f9016b0ace2f95fc87d2937cdda19ef0db65",
+      "phase": "final_answer",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "none",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": false,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 452,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 348,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 800
+  },
+  "user": null,
+  "metadata": {}
+}
